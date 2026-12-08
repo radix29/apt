@@ -5,14 +5,14 @@ Codename: stable
 Architectures: amd64 arm64
 Components: main
 Description: goSSMS and other radix29 tools
-Date: Tue, 01 Dec 2026 18:17:51 UTC
+Date: Tue, 08 Dec 2026 11:06:45 UTC
 MD5Sum:
- 3cfbedc2a746a13cbc6b9a1f55ce6d36      867 main/binary-amd64/Packages
- e6e7ae80cc9dc4988751c76164a4131f      577 main/binary-amd64/Packages.gz
- 05c603d3571c2bf652d58a55604d6f93      867 main/binary-arm64/Packages
- eef46d533a8a04835212db319665f5dd      576 main/binary-arm64/Packages.gz
+ a934846d59f6601e0043eed674962ecd      867 main/binary-amd64/Packages
+ a6ad0ea5955c12ae0fafab1147476efe      575 main/binary-amd64/Packages.gz
+ 3c42c3b46a04290b0a5adca2a9a17e75      867 main/binary-arm64/Packages
+ e5ab0da3525c48be32b989c6df6e0b7b      578 main/binary-arm64/Packages.gz
 SHA256:
- aa12616bbc525f993d4a348e2d84ccdfc7fdb4352d42589774bf26dca975fa95      867 main/binary-amd64/Packages
- b46af569e9cc740c3d71b786b5f8550f132112e2d3b5b6df009c00abf28356b2      577 main/binary-amd64/Packages.gz
- 25fd6d0159991bc7389c8d45f19bb3a27eec00ef8c80ccaf3807b90cc4b84731      867 main/binary-arm64/Packages
- edd2fb9c1bc4b0de933039eab2d1ecec25d73a6e7ff61d707053f3b32215cd1e      576 main/binary-arm64/Packages.gz
+ de4b19ad0585cde66bd2fab2ffa91af4465f031ef05a8ce442a070a363d5e336      867 main/binary-amd64/Packages
+ cf5dadbde5299cf415ff004d4c9cb786a55557a26518e958b933696197d3dafc      575 main/binary-amd64/Packages.gz
+ a668cebb7034f10fe6ec349beaab4ac178383cae2bdbc4b523021cfe9fe0714e      867 main/binary-arm64/Packages
+ 37fa7f0a36bec3395c38e672d5e4d96636c0f151882fba413c6b2df4b2da7581      578 main/binary-arm64/Packages.gz

@@ -8,30 +8,30 @@ Codename: stable
 Architectures: amd64 arm64
 Components: main
 Description: goSSMS and other radix29 tools
-Date: Tue, 01 Dec 2026 18:17:51 UTC
+Date: Tue, 08 Dec 2026 11:06:45 UTC
 MD5Sum:
- 3cfbedc2a746a13cbc6b9a1f55ce6d36      867 main/binary-amd64/Packages
- e6e7ae80cc9dc4988751c76164a4131f      577 main/binary-amd64/Packages.gz
- 05c603d3571c2bf652d58a55604d6f93      867 main/binary-arm64/Packages
- eef46d533a8a04835212db319665f5dd      576 main/binary-arm64/Packages.gz
+ a934846d59f6601e0043eed674962ecd      867 main/binary-amd64/Packages
+ a6ad0ea5955c12ae0fafab1147476efe      575 main/binary-amd64/Packages.gz
+ 3c42c3b46a04290b0a5adca2a9a17e75      867 main/binary-arm64/Packages
+ e5ab0da3525c48be32b989c6df6e0b7b      578 main/binary-arm64/Packages.gz
 SHA256:
- aa12616bbc525f993d4a348e2d84ccdfc7fdb4352d42589774bf26dca975fa95      867 main/binary-amd64/Packages
- b46af569e9cc740c3d71b786b5f8550f132112e2d3b5b6df009c00abf28356b2      577 main/binary-amd64/Packages.gz
- 25fd6d0159991bc7389c8d45f19bb3a27eec00ef8c80ccaf3807b90cc4b84731      867 main/binary-arm64/Packages
- edd2fb9c1bc4b0de933039eab2d1ecec25d73a6e7ff61d707053f3b32215cd1e      576 main/binary-arm64/Packages.gz
+ de4b19ad0585cde66bd2fab2ffa91af4465f031ef05a8ce442a070a363d5e336      867 main/binary-amd64/Packages
+ cf5dadbde5299cf415ff004d4c9cb786a55557a26518e958b933696197d3dafc      575 main/binary-amd64/Packages.gz
+ a668cebb7034f10fe6ec349beaab4ac178383cae2bdbc4b523021cfe9fe0714e      867 main/binary-arm64/Packages
+ 37fa7f0a36bec3395c38e672d5e4d96636c0f151882fba413c6b2df4b2da7581      578 main/binary-arm64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEERosM5f/e6CQ5dB7Dk/Jcq2FJfZMFAmsPD08ACgkQk/Jcq2FJ
-fZPiUA//dM53vxslg8L1+NylLYes8aCNCFk6pQeRMeKD+iHZwm5NCs6ZmXsJVAFw
-2DF9VAlREeZ1BSlsODWYZ+vZXpiYAMOhNnbtkmFIIzanbfotqUgz9BwQ5wyCfqDV
-wjdMBiA+DkDs+/8fLhRwtQs4pA9ajIXjXBuM7eWxJ8Wiw+W8uA2Y7z6ndDO+YncV
-trtc4HjYju3/AGHjGOjpVelQ8I2EclPepOsYDPvF4uAyqGCOkkPHfi/Q5aODJFVv
-e7/4Po6X4Wn5RP2SiW2SmSZzkV4dF0rP3YP6KkgGy/3nZYq+c8wQ9jvIRNhO3eCT
-lVB+XNGpd6G8JIEtZgRVRcKBBf8M2Chw1kG2wISB2GQDd1Uo4X6vZST0COOM7ZmM
-irPoAmFXMT5x4gyqrsQFe59rAzS0PZ3gmVqa9ZZOrHoFMISooDcWKnAb268+/BnC
-dehrpmDvv02TtuNPfEr/lpEM1x0gXGXu0xzRW29D/ktJoaYUtmciYoi3wXXWZzD1
-i2qgt6Sehmxc7PjH0SWkGxc1BiiMbduyYqtqAhqx84b+iWklW8CmNa4sCKimR/kT
-cBL9gH74dHQRhoXbyOeheqzxwHHrq1IZh0G9TiPFKeIzJKUX3ZNMZ9XvNDvyGMSA
-2R/3p4p67XcpVaH1ZsMv1QghFhF9ptJO/7+s0lz023P3d41q9us=
-=MQib
+iQIzBAEBCgAdFiEERosM5f/e6CQ5dB7Dk/Jcq2FJfZMFAmsX5MUACgkQk/Jcq2FJ
+fZM4cQ/9G3WhKFtXnPLFiNg0Ft31fZiNz0u8dkQwpDPBXNxydfO2kKK6Fc27SMyL
+6mVGzIie0Be52LaBdH8dhvEeFwL65edWuhoh6l6A4Sk6Jof+LcuYpwYXeOThGqeT
+K/sCLT7cMWXsvPlsjuYjs4vvzGbLoWwaLzPvcvGKu6w9V0Y2wZERSHULMEMTgORf
+61/f0OvpvwlJLLRyAV4DcDMVNMvWPQ53I3s+B/BMSFe8YT9/mX5KK6yw4jXloQp/
+lCdvhUlSDjAglxkJq6xSxmlPCfIZMjIm9chm3RZQrzrRFp8tUR2uxN4kWVojqGLP
+7wBo/M2axhi0YweU7sdxUXJh01qwjcuqV0KSVSq2q1bm+iGlkvC7/vcqyuuFNeuH
+rvo2hfRNJ+yu8AG6IVJnrcKcBXEYovIUYy5Mzd3YjNS5qkrjM5X4xuNy+d/pQ0To
+tN4xz7B8QKiCGyry836gUq65lar19Ci7z6YVzDzsWnpM78Zqv9MPpbG2vYU0VVvM
+QrIu74jaqAgGr1Q3BRpzlFSSBaxnkKJX+T2R9GdG7KGFJ6Gybekej+Fwuzv403oA
+yiHny9plvJPvAvGXj5Tcqk8uKHWJE0vHSXCPy/fGrws8JtRoPKv8p5MGxlmNpHNY
+MmPnyD5oG6m+vbwAw/gmbBDRgokf2/VKXwEo7OGemKaPqZm6H2o=
+=+pjn
 -----END PGP SIGNATURE-----
