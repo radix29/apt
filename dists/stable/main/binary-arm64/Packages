@@ -1,13 +1,13 @@
 Package: gossms
-Version: 1.0.1
+Version: 1.0.2
 Architecture: arm64
 Maintainer: radix29 <radu_colceriu@hotmail.com>
-Installed-Size: 30588
-Filename: pool/main/g/gossms/gossms_1.0.1_arm64.deb
-Size: 8758368
-MD5sum: 7c7105a18403b68e69820f3d2b31411a
-SHA1: b6eec0245952899fe2dfcb1e61a66321dba218dd
-SHA256: 41f4d1b38375da659c552be1409d6d988c73dfe9073ffc21da19aca01c96415d
+Installed-Size: 31036
+Filename: pool/main/g/gossms/gossms_1.0.2_arm64.deb
+Size: 8915840
+MD5sum: c0e27e4402f17759a6ff313a8147dc5d
+SHA1: 45d92601d8a90dd1ad85a391f103dcbf1c896e79
+SHA256: c6d052b907703b44b4939f8ea3a6a4de46f9b93f717beb6334e00de0f49b0567
 Section: database
 Priority: optional
 Homepage: https://github.com/radix29/gossms
